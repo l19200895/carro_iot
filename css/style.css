@@ -1,0 +1,690 @@
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+body
+{
+    background:
+        radial-gradient(circle at top left,
+        rgba(0,255,255,.08),
+        transparent 30%),
+
+        radial-gradient(circle at top right,
+        rgba(168,85,247,.12),
+        transparent 35%),
+
+        #0b0f19;
+
+    color: white;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    overflow-x: hidden;
+
+    min-height: 100vh;
+}
+
+/* ===================================== */
+/* MAIN */
+/* ===================================== */
+.main-container
+{
+    padding: 20px;
+}
+
+/* ===================================== */
+/* TOPBAR */
+/* ===================================== */
+.topbar
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 30px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(255,255,255,.05);
+
+    backdrop-filter: blur(15px);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 0 15px rgba(0,255,255,.15),
+        0 0 25px rgba(168,85,247,.15);
+}
+.topbar h2
+{
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 2.2rem;
+
+    font-weight: 800;
+
+    background:
+        linear-gradient(
+            90deg,
+            #00e5ff,
+            #8b5cf6,
+            #ff4df0
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+}
+
+/* ===================================== */
+/* CONTENT */
+/* ===================================== */
+.content-row
+{
+    min-height: auto;
+}
+
+/* ===================================== */
+/* CARDS */
+/* ===================================== */
+.dashboard-card
+{
+    background:
+        rgba(255,255,255,.04);
+
+    backdrop-filter:
+        blur(20px);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 0 20px rgba(0,255,255,.08),
+        0 0 25px rgba(168,85,247,.08);
+
+    height: auto;
+}
+
+/* ===================================== */
+/* TITLES */
+/* ===================================== */
+.section-title
+{
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 1.8rem;
+
+    font-weight: 700;
+
+    color: white;
+
+    letter-spacing: 1px;
+}
+
+/* ===================================== */
+/* JOYSTICK */
+/* ===================================== */
+.joystick-container
+{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+/* ===================================== */
+/* GRID */
+/* ===================================== */
+.joystick-grid
+{
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 110px);
+
+    gap: 18px;
+}
+
+/* ===================================== */
+/* MOVE BUTTONS */
+/* ===================================== */
+.move-btn
+{
+    width: 110px;
+    height: 110px;
+
+    border-radius: 24px;
+
+    border:
+        1px solid rgba(255,255,255,.15);
+
+    background:
+        rgba(255,255,255,.05);
+
+    backdrop-filter:
+        blur(15px);
+
+    color: white;
+
+    font-size: 42px;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+    box-shadow:
+        0 0 10px rgba(0,255,255,.25),
+        0 0 18px rgba(168,85,247,.20),
+        inset 0 0 10px rgba(255,255,255,.05);
+}
+
+/* ===================================== */
+/* HOVER */
+/* ===================================== */
+.move-btn:hover
+{
+    transform:
+        translateY(-4px);
+
+    border-color:
+        rgba(0,255,255,.6);
+
+    box-shadow:
+        0 0 15px rgba(0,255,255,.5),
+        0 0 30px rgba(168,85,247,.4);
+}
+
+/* ===================================== */
+/* ACTIVE */
+/* ===================================== */
+.move-btn:active
+{
+    transform:
+        scale(.95);
+}
+
+/* ===================================== */
+/* STOP */
+/* ===================================== */
+.stop-btn
+{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,0,140,.20),
+            rgba(255,0,80,.20)
+        );
+
+    box-shadow:
+        0 0 15px rgba(255,0,120,.35);
+}
+/* ===================================== */
+/* BOTÓN 90 GRADOS */
+/* ===================================== */
+.giro-btn
+{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,255,255,.10),
+            rgba(168,85,247,.15)
+        );
+
+    box-shadow:
+        0 0 15px rgba(168,85,247,.35);
+}
+
+/* ===================================== */
+/* STATUS */
+/* ===================================== */
+.status-box
+{
+    background:
+        rgba(10,20,45,.65);
+
+    border:
+        1px solid rgba(255,255,255,.06);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    min-height: 250px;
+}
+
+/* ===================================== */
+/* TEXT */
+/* ===================================== */
+.status-box p
+{
+    font-size: 18px;
+
+    margin-bottom: 20px;
+
+    color: #38bdf8;
+}
+
+/* ===================================== */
+/* FORM */
+/* ===================================== */
+.form-control
+{
+    background:
+        rgba(10,20,45,.8)
+        !important;
+
+    border:
+        1px solid rgba(255,255,255,.08)
+        !important;
+
+    color:
+        white
+        !important;
+
+    border-radius:
+        15px;
+}
+.form-control::placeholder
+{
+    color: #d8b4fe !important;
+
+    opacity: 1;
+}
+
+/* ===================================== */
+/* RANGE */
+/* ===================================== */
+.form-range::-webkit-slider-thumb
+{
+    background: #38bdf8;
+}
+
+/* ===================================== */
+/* LIST */
+/* ===================================== */
+.list-group-item
+{
+    background:
+        rgba(255,255,255,.04);
+
+    border:
+        1px solid rgba(255,255,255,.05);
+
+    color: white;
+
+    border-radius: 12px;
+
+    margin-bottom: 10px;
+
+    backdrop-filter: blur(15px);
+
+    transition: .25s;
+}
+
+.list-group-item:hover
+{
+    border-color:
+        rgba(0,229,255,.4);
+
+    transform:
+        translateX(5px);
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+@media(max-width: 992px)
+{
+    .content-row
+    {
+        min-height: auto;
+    }
+
+    .dashboard-card
+    {
+        margin-bottom: 20px;
+    }
+
+    .joystick-grid
+    {
+        grid-template-columns: repeat(3, 75px);
+    }
+
+    .move-btn
+    {
+        width: 75px;
+
+        height: 75px;
+
+        font-size: 28px;
+    }
+}
+/* ===================================== */
+/* BOTÓN 360 GRADOS */
+/* ===================================== */
+.btn-360
+{
+    height: 65px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 18px;
+
+    color: white;
+
+    font-weight: 700;
+
+    background:
+        rgba(255,255,255,.05);
+
+    backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 0 12px rgba(0,255,255,.30),
+        0 0 20px rgba(168,85,247,.25);
+
+    transition: .25s;
+}
+
+.btn-360:hover
+{
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 18px rgba(0,255,255,.5),
+        0 0 30px rgba(168,85,247,.4);
+}
+/* ===================================== */
+/* BOTÓN ACTUALIZAR VELOCIDAD */
+/* ===================================== */
+.btn-velocidad
+{
+    height: 55px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 16px;
+
+    color: white;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,.12),
+            rgba(168,85,247,.18)
+        );
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 0 12px rgba(0,229,255,.35),
+        0 0 20px rgba(168,85,247,.25);
+
+    transition: .25s;
+}
+
+.btn-velocidad:hover
+{
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 18px rgba(0,229,255,.55),
+        0 0 30px rgba(168,85,247,.40);
+}
+/* ===================================== */
+/* BOTÓN GENERAR MOVIMIENTOS DEMO */
+/* ===================================== */
+.btn-demo
+{
+    height: 50px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-weight: 600;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,.15),
+            rgba(168,85,247,.20)
+        );
+
+    box-shadow:
+        0 0 12px rgba(0,229,255,.30),
+        0 0 20px rgba(168,85,247,.25);
+
+    transition: .25s;
+}
+
+.btn-demo:hover
+{
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(0,229,255,.5),
+        0 0 30px rgba(168,85,247,.4);
+}
+/* ===================================== */
+/* BOTÓN EJECUTAR DEMO */
+/* ===================================== */
+.btn-ejecutar
+{
+    height: 50px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-weight: 600;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,0,140,.15),
+            rgba(168,85,247,.20)
+        );
+
+    box-shadow:
+        0 0 12px rgba(255,0,140,.25),
+        0 0 20px rgba(168,85,247,.25);
+
+    transition: .25s;
+}
+.form-select
+{
+    background:
+        rgba(255,255,255,.05) !important;
+
+    border:
+        1px solid rgba(255,255,255,.10) !important;
+
+    color:
+        white !important;
+
+    border-radius:
+        15px;
+
+    backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 0 10px rgba(0,229,255,.15);
+}
+.demo-card
+{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,.03),
+            rgba(168,85,247,.06)
+        );
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,.08),
+        0 0 25px rgba(168,85,247,.08);
+}
+.glass-btn
+{
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 15px;
+
+    color: white;
+
+    font-weight: 600;
+
+    background:
+        rgba(255,255,255,.06);
+
+    backdrop-filter:
+        blur(15px);
+
+    border:
+        1px solid rgba(255,255,255,.10);
+
+    box-shadow:
+        0 0 12px rgba(0,229,255,.25),
+        0 0 20px rgba(168,85,247,.20);
+
+    transition: .25s;
+}
+
+.glass-btn:hover
+{
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(0,229,255,.5),
+        0 0 30px rgba(168,85,247,.4);
+}
+/* ===================================== */
+/* TÍTULO PRINCIPAL DE MONITOREO */
+/* ===================================== */
+.main-title
+{
+    width: 100%;
+
+    text-align: center;
+
+    margin: 0;
+
+    font-size: 2.2rem;
+
+    font-weight: 800;
+
+    background:
+        linear-gradient(
+            90deg,
+            #00e5ff,
+            #8b5cf6,
+            #ff4df0
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+.monitor-box
+{
+    background:
+        rgba(0,20,60,.35);
+
+    backdrop-filter:
+        blur(15px);
+
+    border:
+        1px solid rgba(0,229,255,.12);
+
+    box-shadow:
+        inset 0 0 20px rgba(0,229,255,.05);
+
+    border-radius: 25px;
+
+    padding: 25px;
+}
+.status-box p
+{
+    color: #66d9ff;
+
+    font-weight: 500;
+
+    margin-bottom: 20px;
+}
+
+.status-box h5
+{
+    color: white;
+
+    font-weight: 700;
+}
+.list-group
+{
+    max-height: 250px;
+
+    overflow-y: auto;
+
+    padding-right: 5px;
+}
+.monitor-card
+{
+    min-height: 360px;
+}
+.iot-image
+{
+    max-height: 250px;
+
+    border-radius: 20px;
+
+    border:
+        1px solid rgba(255,255,255,.10);
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,.15),
+        0 0 25px rgba(168,85,247,.15);
+}
+.system-card
+{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,.03),
+            rgba(168,85,247,.06)
+        );
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,.08),
+        0 0 30px rgba(168,85,247,.08);
+}
+select option
+{
+    background: #1e293b;
+    color: white;
+}
